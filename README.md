@@ -83,3 +83,5 @@ Call of Duty 2 (2005, IW engine 2.0) splits the game into the exe (game logic, p
 
 Free to use and share. This project contains no game code or game files.
 Call of Duty is a trademark of Activision; this project is not affiliated with or endorsed by Activision.
+
+<a href="https://www.buymeacoffee.com/0xtRx" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
