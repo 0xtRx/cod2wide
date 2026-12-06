@@ -1,3 +1,5 @@
+<img width="5120" height="1440" alt="202612~2" src="https://github.com/user-attachments/assets/7051da36-ae4d-48df-9a0b-515610921270" />
+
 # cod2wide
 
 **Ultrawide and super-ultrawide fix for Call of Duty 2 (single player).**
